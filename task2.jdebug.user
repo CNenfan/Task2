@@ -1,0 +1,24 @@
+
+
+OpenDocument="tasks.c", FilePath="D:/Enfan/Robomaster/stm32_learning/Examination/Task2/Middlewares/Third_Party/FreeRTOS/Source/tasks.c", Line=3422
+OpenDocument="chassisControl.c", FilePath="D:/Enfan/Robomaster/stm32_learning/Examination/Task2/Application/ChassisControl/chassisControl.c", Line=36
+OpenDocument="freertos.c", FilePath="D:/Enfan/Robomaster/stm32_learning/Examination/Task2/Core/Src/freertos.c", Line=159
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=0, w=306, h=739, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=2
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=0, w=658, h=739, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, RefreshRate=5
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=0, y=0, w=859, h=754, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=1, y=0, w=1700, h=754, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=1, CodePaneShown=1, PinCursor="Cursor Movable", TimePerDiv="100 ms / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="1472;492", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=1, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="1473;-69", CodeGraphLegendShown=1, CodeGraphLegendPosition="1488;0"
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time"], ColWidths=[100;759]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="DESCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[246;70;78;62;62;94;110;126;126]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[91;144;198]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Refresh";"Expression";"Value"], ColWidths=[74;154;430]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;830]
+WatchedExpression="angle_ref", RefreshState=2, Window=Watched Data 1
+WatchedExpression="angle_measure", RefreshState=2, Window=Watched Data 1
+WatchedExpression="angle_output", RefreshState=2, Window=Watched Data 1
+WatchedExpression="speed_ref", RefreshState=2, Window=Watched Data 1
+WatchedExpression="speed_measure", RefreshState=2, Window=Watched Data 1
+WatchedExpression="speed_output", RefreshState=2, Window=Watched Data 1

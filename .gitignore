@@ -1,0 +1,6 @@
+build/**
+Drivers/**
+debug_captures/
+tools/**
+tmp/**
+.vscode/**
